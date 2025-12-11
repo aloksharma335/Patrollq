@@ -1,0 +1,20 @@
+# Python cache / virtual envs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# ML artifacts (large files)
+Crimes_-_2001_to_Present_*.csv
+artifacts/data/
+artifacts/models/
+artifacts/embeddings/
+mlruns/
+
+# Logs and checkpoints
+artifacts/progress/
+*.log
